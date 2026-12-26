@@ -84,7 +84,7 @@
 
 | Phase | Status |
 |---|---|
-| 1. Hero Section | Not started |
+| 1. Hero Section | Done |
 | 2. Navbar | Not started |
 | 3. Before & After | Not started |
 | 4. Preset Gallery | Not started |
