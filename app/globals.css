@@ -46,3 +46,8 @@ a {
   color: #171717;
   text-decoration: underline;
 }
+
+.wwh-bottom {
+  margin-top: clamp(10px, 2.5vh, 22px);
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}

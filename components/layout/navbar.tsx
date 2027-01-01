@@ -8,10 +8,9 @@ import { AnimatePresence, motion } from "motion/react";
 import { Menu, X, ArrowUpRight } from "lucide-react";
 
 const navLinks = [
-    { label: "Home", href: "/" },
-    { label: "Presets", href: "#presets" },
-    { label: "About", href: "#about" },
-    { label: "Contact", href: "#contact" },
+    { label: "Presets", href: "#products" },
+    { label: "Compare", href: "#compare" },
+    { label: "Pricing", href: "#pricing" },
 ];
 
 export default function Navbar() {
@@ -55,7 +54,7 @@ export default function Navbar() {
                     href="#presets"
                     className="hidden shrink-0 items-center gap-1.5 rounded-full bg-[var(--color-button-ink)] px-4 py-2 text-[11px] font-medium !text-white transition-opacity hover:opacity-80 md:flex"
                 >
-                    <span className="!text-white">Explore Collection</span>
+                    <span className="!text-white">Get All Collection</span>
                     <ArrowUpRight size={13} className="!text-white" />
                 </Link>
 

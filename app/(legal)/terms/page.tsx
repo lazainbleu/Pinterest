@@ -61,7 +61,7 @@ export default function TermsPage() {
                     Product License
                 </h2>
                 <p className="text-base leading-7 text-[var(--color-body)]">
-                    Your purchase grants you a license to use, modify, and resell work created with LAZAIN BLEU presets, provided it remains under the LAZAIN BLEU license. Original preset files may not be redistributed or resold as standalone products.
+                    Your purchase grants you a license to use, modify, and resell work created with lazainbleu presets, provided it remains under the lazainbleu license. Original preset files may not be redistributed or resold as standalone products.
                 </p>
             </motion.section>
 
