@@ -44,3 +44,5 @@ jobs:
 
       - name: Build
         run: pnpm build
+        env:
+          NEXT_PUBLIC_POLAR_CHECKOUT_URL: ${{ secrets.NEXT_PUBLIC_POLAR_CHECKOUT_URL }}
