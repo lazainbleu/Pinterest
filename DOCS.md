@@ -32,6 +32,7 @@ Turn Pinterest visitors into buyers with one clear offer, a visible before/after
 ## Requirements
 - Mobile first. Most Pinterest traffic is on phones.
 - Every Buy button goes to the same Polar checkout link.
+- Set your checkout URL in `NEXT_PUBLIC_POLAR_CHECKOUT_URL` in `.env` and your deployment environment. `.env.example` is a blank template; CI uses a reserved `example.invalid` URL only for its build check.
 - Fast load: static pages, compressed images, no heavy scripts.
 - Track visits, Buy button clicks, and purchases, so conversion can be measured.
 - Copy is in English.
