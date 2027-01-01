@@ -64,16 +64,16 @@ export default function Presets() {
     return (
         <section
             id="presets"
-            className="bg-[var(--color-canvas)] py-20 md:py-28"
+            className="bg-[var(--color-canvas)] pt-8 pb-16 sm:pt-12 sm:pb-20 lg:py-28"
         >
             <div className="mx-auto max-w-[var(--content-max)] px-5 md:px-8 lg:px-12">
 
                 <div className="mb-12 text-center">
-                    <h2 className="text-3xl font-semibold tracking-tight text-[var(--color-ink)] md:text-5xl">
+                    <h2 className="type-section-heading text-[var(--color-ink)]">
                         Discover Your Style
                     </h2>
 
-                    <p className="mx-auto mt-4 max-w-xl text-sm leading-relaxed text-[var(--color-muted)] md:text-base">
+                    <p className="type-body mx-auto mt-4 max-w-xl text-[var(--color-muted)]">
                         Find your perfect preset and create a look that reflects your
                         unique perspective.
                     </p>

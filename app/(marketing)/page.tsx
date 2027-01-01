@@ -9,7 +9,7 @@ import Cta from "./_components/Cta";
 
 export default function Home() {
   return (
-    <main>
+    <>
       <Hero />
       <Presets />
       <Compare />
@@ -19,6 +19,6 @@ export default function Home() {
       <Testimonial />
       <Faq />
       <Cta />
-    </main>
+    </>
   );
 }

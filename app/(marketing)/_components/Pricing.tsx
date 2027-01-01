@@ -3,6 +3,7 @@
 
 import { motion } from "motion/react";
 import { Check, Infinity } from "lucide-react";
+import { getPolarCheckoutUrl } from "@/lib/checkout";
 
 const features = [
     "Full access to all Lightroom presets",
@@ -18,11 +19,11 @@ export default function Pricing() {
         <section id="pricing" className="w-full px-5 py-20 sm:py-24 lg:py-32">
             <div className="mx-auto max-w-6xl">
                 <div className="mb-14 text-center sm:mb-16">
-                    <span className="mb-4 block text-[11px] font-semibold uppercase tracking-[0.22em] text-[#777777]">
+                    <span className="type-label mb-4 block uppercase tracking-[0.22em] text-[#777777]">
                         Pricing
                     </span>
 
-                    <h2 className="text-balance text-3xl font-semibold tracking-[-0.045em] text-[#171717] sm:text-4xl md:text-5xl">
+                    <h2 className="type-section-heading text-balance text-[#171717]">
                         Everything you need.
                         <br />
                         <span className="text-[#999999]">
@@ -30,7 +31,7 @@ export default function Pricing() {
                         </span>
                     </h2>
 
-                    <p className="mx-auto mt-5 max-w-lg text-sm leading-7 text-[#777777] sm:text-base">
+                    <p className="type-body mx-auto mt-5 max-w-lg text-[#777777]">
                         A complete collection of Lightroom presets.
                         One simple payment, endless creative possibilities.
                     </p>
@@ -65,42 +66,42 @@ export default function Pricing() {
                         {/* Price */}
                         <div className="flex flex-col">
                             <div className="flex items-center gap-3">
-                                <h3 className="text-lg font-semibold tracking-tight text-white sm:text-xl">
+                                <h3 className="type-card-heading text-white">
                                     Lifetime Access
                                 </h3>
 
-                                <span className="rounded-full border border-white/10 bg-white/[0.06] px-3 py-1 text-[10px] font-medium tracking-wide text-neutral-300">
+                                <span className="type-label rounded-full border border-white/10 bg-white/[0.06] px-3 py-1 tracking-wide text-neutral-300">
                                     Best Value
                                 </span>
                             </div>
 
                             <div className="mt-10">
                                 <div className="flex items-baseline gap-2">
-                                    <span className="text-7xl font-medium tracking-[-0.075em] text-white sm:text-8xl">
+                                    <span className="type-section-heading tracking-[-0.075em] text-white">
                                         $9
                                     </span>
                                 </div>
 
-                                <div className="mt-3 flex items-center gap-2 text-xs text-neutral-500 sm:text-sm">
+                                <div className="type-label mt-3 flex items-center gap-2 text-neutral-500">
                                     <span className="line-through">$29</span>
                                     <span>·</span>
                                     <span>One-time payment</span>
                                 </div>
                             </div>
 
-                            <p className="mt-8 max-w-sm text-sm leading-7 text-neutral-400">
+                            <p className="type-body mt-8 max-w-sm text-neutral-400">
                                 Get the complete Lightroom presets collection
                                 and create beautiful photos with your own style.
                             </p>
 
                             <a
-                                href="/checkout"
-                                className="mt-9 inline-flex min-h-[52px] w-full items-center justify-center rounded-full bg-white px-7 text-sm font-semibold text-[#171717] transition-all duration-300 hover:bg-[#e5e5e5] sm:w-fit"
+                                href={getPolarCheckoutUrl()}
+                                className="mt-9 inline-flex min-h-[52px] w-full items-center justify-center rounded-full bg-white px-7 text-sm text-[#171717] transition-all duration-300 hover:bg-[#e5e5e5] sm:w-fit"
                             >
                                 Get Lifetime Access
                             </a>
 
-                            <div className="mt-5 flex items-center gap-2 text-xs text-neutral-500">
+                            <div className="type-label mt-5 flex items-center gap-2 text-neutral-500">
                                 <Infinity className="h-4 w-4" strokeWidth={1.5} />
                                 <span>Pay once. Yours forever.</span>
                             </div>
@@ -108,7 +109,7 @@ export default function Pricing() {
 
                         {/* Features */}
                         <div className="border-t border-white/[0.09] pt-9 md:border-l md:border-t-0 md:pl-12 md:pt-0 lg:pl-16">
-                            <h4 className="mb-8 text-sm font-medium text-white">
+                            <h4 className="mb-8 text-base text-white">
                                 Inside the Collection
                             </h4>
 
@@ -116,7 +117,7 @@ export default function Pricing() {
                                 {features.map((feature) => (
                                     <li
                                         key={feature}
-                                        className="flex items-start gap-4 text-sm leading-relaxed text-neutral-300"
+                                        className="type-body flex items-start gap-4 text-neutral-300"
                                     >
                                         <span className="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-white/[0.08]">
                                             <Check
@@ -133,7 +134,7 @@ export default function Pricing() {
                     </div>
 
                     <div className="border-t border-white/[0.08] px-7 py-5 text-center sm:px-10">
-                        <p className="text-xs tracking-wide text-neutral-500">
+                        <p className="type-label tracking-wide text-neutral-500">
                             No subscriptions. No recurring fees. Just one payment.
                         </p>
                     </div>

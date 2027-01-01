@@ -28,6 +28,7 @@
 
 * {
   box-sizing: border-box;
+  font-weight: 400;
 }
 
 body {
@@ -35,6 +36,49 @@ body {
   background: var(--color-canvas);
   color: var(--color-ink);
   font-family: var(--font-geist-sans), "Helvetica Neue", Arial, sans-serif;
+}
+
+.type-section-heading {
+  font-size: var(--marketing-title-size, clamp(28px, min(4.6vw, 7svh), 74px));
+  line-height: 1.02;
+  letter-spacing: -0.025em;
+  font-weight: 400;
+}
+
+.type-card-heading {
+  font-size: clamp(1.125rem, 1.7vw, 1.5rem);
+  line-height: 1.25;
+  letter-spacing: -0.025em;
+  font-weight: 400;
+}
+
+.type-body {
+  font-size: clamp(0.875rem, 1vw, 1rem);
+  line-height: 1.65;
+}
+
+.type-label {
+  font-size: clamp(0.6875rem, 0.8vw, 0.75rem);
+}
+
+.marketing-layout {
+  min-width: 0;
+  --marketing-title-size: clamp(28px, min(4.6vw, 7vh), 74px);
+  --marketing-title-size: clamp(28px, min(4.6vw, 7svh), 74px);
+}
+
+@media (max-width: 639px) {
+  .marketing-layout #top {
+    height: clamp(32.5rem, 66vh, 42rem) !important;
+    height: clamp(32.5rem, 66svh, 42rem) !important;
+  }
+}
+
+@media (min-width: 640px) and (max-width: 1023px) {
+  .marketing-layout #top {
+    height: clamp(40rem, 72vh, 52rem) !important;
+    height: clamp(40rem, 72svh, 52rem) !important;
+  }
 }
 
 a {

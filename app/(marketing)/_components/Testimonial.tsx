@@ -145,7 +145,7 @@ function TestimonialCard({ item }: { item: TestimonialItem }) {
             </div>
 
             {/* Quote */}
-            <p className="text-sm leading-[1.75] text-[var(--color-body)]">
+            <p className="type-body text-[var(--color-body)]">
                 &ldquo;{item.quote}&rdquo;
             </p>
 
@@ -153,17 +153,17 @@ function TestimonialCard({ item }: { item: TestimonialItem }) {
             <div className="mt-5 flex items-center gap-3 border-t border-[var(--color-hairline)] pt-4">
                 <div
                     aria-label={`${item.name} initials`}
-                    className={`flex h-[42px] w-[42px] shrink-0 items-center justify-center rounded-full bg-gradient-to-br ${item.gradient} text-xs font-semibold tracking-wide text-white shadow-sm ring-1 ring-white/10`}
+                    className={`flex h-[42px] w-[42px] shrink-0 items-center justify-center rounded-full bg-gradient-to-br ${item.gradient} text-xs tracking-wide text-white shadow-sm ring-1 ring-white/10`}
                 >
                     {item.initials}
                 </div>
 
                 <div className="min-w-0">
-                    <p className="truncate text-sm font-semibold text-[var(--color-ink)]">
+                    <p className="truncate text-sm text-[var(--color-ink)]">
                         {item.name}
                     </p>
 
-                    <p className="truncate text-xs text-[var(--color-muted)]">
+                    <p className="type-label truncate text-[var(--color-muted)]">
                         {item.role} · {item.company}
                     </p>
                 </div>
@@ -238,15 +238,15 @@ export default function Testimonial() {
 
                 {/* Header */}
                 <header className="mb-10 text-center sm:mb-12 lg:mb-14">
-                    <span className="text-[10px] font-semibold uppercase tracking-[0.25em] text-[var(--color-muted)]">
+                    <span className="type-label uppercase tracking-[0.25em] text-[var(--color-muted)]">
                         Testimonials
                     </span>
 
-                    <h2 className="mt-3 text-3xl font-semibold tracking-[-0.05em] text-[var(--color-ink)] sm:text-4xl lg:text-[42px]">
+                    <h2 className="type-section-heading mt-3 text-[var(--color-ink)]">
                         Loved by creators.
                     </h2>
 
-                    <p className="mx-auto mt-3 max-w-sm text-sm leading-6 text-[var(--color-body)]">
+                    <p className="type-body mx-auto mt-3 max-w-sm text-[var(--color-body)]">
                         Better edits, less time, and more creative freedom.
                     </p>
                 </header>

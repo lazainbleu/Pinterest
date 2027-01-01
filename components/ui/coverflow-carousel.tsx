@@ -357,12 +357,12 @@ export function CoverflowCarousel({
                     key={selected}
                     className="mt-5 flex flex-col items-center px-6 text-center animate-in fade-in duration-300"
                 >
-                    <h3 className="text-base font-semibold tracking-tight text-[var(--color-ink)] md:text-lg">
+                    <h3 className="type-card-heading text-[var(--color-ink)]">
                         {active.title}
                     </h3>
 
                     {active.subtitle && (
-                        <p className="mt-1 text-sm text-[var(--color-muted)]">
+                        <p className="type-body mt-1 text-[var(--color-muted)]">
                             {active.subtitle}
                         </p>
                     )}

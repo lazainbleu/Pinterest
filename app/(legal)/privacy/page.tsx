@@ -57,7 +57,7 @@ export default function PrivacyPage() {
                 variants={itemVariants}
                 className="mb-8"
             >
-                <h2 className="mb-3 text-lg font-medium tracking-[-0.015em] text-[var(--color-ink)]">
+                <h2 className="mb-3 text-lg tracking-[-0.015em] text-[var(--color-ink)]">
                     Information We Collect
                 </h2>
                 <p className="text-base leading-7 text-[var(--color-body)]">
@@ -69,7 +69,7 @@ export default function PrivacyPage() {
                 variants={itemVariants}
                 className="mb-8"
             >
-                <h2 className="mb-3 text-lg font-medium tracking-[-0.015em] text-[var(--color-ink)]">
+                <h2 className="mb-3 text-lg tracking-[-0.015em] text-[var(--color-ink)]">
                     Payments
                 </h2>
                 <p className="text-base leading-7 text-[var(--color-body)]">
@@ -81,7 +81,7 @@ export default function PrivacyPage() {
                 variants={itemVariants}
                 className="mb-8"
             >
-                <h2 className="mb-3 text-lg font-medium tracking-[-0.015em] text-[var(--color-ink)]">
+                <h2 className="mb-3 text-lg tracking-[-0.015em] text-[var(--color-ink)]">
                     How We Use Your Information
                 </h2>
                 <p className="text-base leading-7 text-[var(--color-body)]">
@@ -93,7 +93,7 @@ export default function PrivacyPage() {
                 variants={itemVariants}
                 className="mb-8"
             >
-                <h2 className="mb-3 text-lg font-medium tracking-[-0.015em] text-[var(--color-ink)]">
+                <h2 className="mb-3 text-lg tracking-[-0.015em] text-[var(--color-ink)]">
                     Contact
                 </h2>
                 <p className="text-base leading-7 text-[var(--color-body)]">

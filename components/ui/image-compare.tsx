@@ -209,8 +209,8 @@ export function ImageCompare({
           border-radius: 4px;
           background: rgba(20,20,20,.3);
           color: rgba(255,255,255,.9);
-          font-size: 9px;
-          font-weight: 500;
+          font-size: 11px;
+          font-weight: 400;
           letter-spacing: .12em;
           backdrop-filter: blur(10px);
           -webkit-backdrop-filter: blur(10px);

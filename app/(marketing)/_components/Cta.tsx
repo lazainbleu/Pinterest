@@ -3,6 +3,7 @@
 
 import { motion, useReducedMotion } from "motion/react";
 import { ArrowUpRight, Check } from "lucide-react";
+import { getPolarCheckoutUrl } from "@/lib/checkout";
 
 const features = [
     "All Lightroom presets included",
@@ -51,30 +52,30 @@ export default function Cta() {
                 <div className="relative grid gap-9 px-7 py-9 md:grid-cols-2 md:gap-12 md:px-12 md:py-12">
                     {/* Main CTA */}
                     <div className="flex flex-col items-start justify-center">
-                        <span className="mb-5 text-[10px] tracking-[0.15em] text-white/50">
+                        <span className="type-label mb-5 tracking-[0.15em] text-white/50">
                             THE LIGHTROOM COLLECTION
                         </span>
 
-                        <h2 className="max-w-md text-3xl font-medium leading-[1.1] tracking-tight md:text-4xl">
+                        <h2 className="type-section-heading max-w-md">
                             Your photos.
                             <br />
                             Your signature style.
                         </h2>
 
-                        <p className="mt-4 max-w-sm text-[13px] leading-6 text-white/55">
+                        <p className="type-body mt-4 max-w-sm text-white/55">
                             Discover the perfect look for every photo with our curated
                             Lightroom presets collection.
                         </p>
 
                         <a
-                            href="#pricing"
-                            className="group mt-6 inline-flex items-center gap-4 rounded-full px-5 py-3.5 text-xs font-medium transition-transform hover:scale-[1.03]"
+                            href={getPolarCheckoutUrl()}
+                            className="group mt-6 inline-flex items-center gap-4 rounded-full px-5 py-3.5 text-sm transition-transform hover:scale-[1.03]"
                             style={{
                                 background: "var(--color-canvas)",
                                 color: "var(--color-ink)",
                             }}
                         >
-                            Explore Collection
+                            Get Lifetime Access
                             <ArrowUpRight
                                 size={15}
                                 className="transition-transform group-hover:translate-x-1 group-hover:-translate-y-1"
@@ -84,7 +85,7 @@ export default function Cta() {
 
                     {/* Features */}
                     <div className="flex flex-col justify-center border-t border-white/10 pt-8 md:border-l md:border-t-0 md:pl-10 md:pt-0">
-                        <h3 className="mb-6 text-xs font-medium">
+                        <h3 className="mb-6 text-base">
                             Inside the Collection
                         </h3>
 
@@ -92,7 +93,7 @@ export default function Cta() {
                             {features.map((feature) => (
                                 <li
                                     key={feature}
-                                    className="flex items-center gap-3 text-[13px] text-white/75"
+                                    className="type-body flex items-center gap-3 text-white/75"
                                 >
                                     <span className="flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-white/10">
                                         <Check size={11} />

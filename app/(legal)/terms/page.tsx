@@ -57,7 +57,7 @@ export default function TermsPage() {
                 variants={itemVariants}
                 className="mb-8"
             >
-                <h2 className="mb-3 text-lg font-medium tracking-[-0.015em] text-[var(--color-ink)]">
+                <h2 className="mb-3 text-lg tracking-[-0.015em] text-[var(--color-ink)]">
                     Product License
                 </h2>
                 <p className="text-base leading-7 text-[var(--color-body)]">
@@ -69,7 +69,7 @@ export default function TermsPage() {
                 variants={itemVariants}
                 className="mb-8"
             >
-                <h2 className="mb-3 text-lg font-medium tracking-[-0.015em] text-[var(--color-ink)]">
+                <h2 className="mb-3 text-lg tracking-[-0.015em] text-[var(--color-ink)]">
                     Payments
                 </h2>
                 <p className="text-base leading-7 text-[var(--color-body)]">
@@ -81,7 +81,7 @@ export default function TermsPage() {
                 variants={itemVariants}
                 className="mb-8"
             >
-                <h2 className="mb-3 text-lg font-medium tracking-[-0.015em] text-[var(--color-ink)]">
+                <h2 className="mb-3 text-lg tracking-[-0.015em] text-[var(--color-ink)]">
                     Refunds
                 </h2>
                 <p className="text-base leading-7 text-[var(--color-body)]">
@@ -101,7 +101,7 @@ export default function TermsPage() {
                 variants={itemVariants}
                 className="mb-8"
             >
-                <h2 className="mb-3 text-lg font-medium tracking-[-0.015em] text-[var(--color-ink)]">
+                <h2 className="mb-3 text-lg tracking-[-0.015em] text-[var(--color-ink)]">
                     Compatibility
                 </h2>
                 <p className="text-base leading-7 text-[var(--color-body)]">
@@ -113,7 +113,7 @@ export default function TermsPage() {
                 variants={itemVariants}
                 className="mb-8"
             >
-                <h2 className="mb-3 text-lg font-medium tracking-[-0.015em] text-[var(--color-ink)]">
+                <h2 className="mb-3 text-lg tracking-[-0.015em] text-[var(--color-ink)]">
                     Contact
                 </h2>
                 <p className="text-base leading-7 text-[var(--color-body)]">

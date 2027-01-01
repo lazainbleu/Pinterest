@@ -40,12 +40,12 @@ export default function Faq() {
                 <header className="mb-6 sm:mb-8">
                     <h2
                         id={`${id}-heading`}
-                        className="text-[clamp(1.375rem,3vw,1.75rem)] font-semibold leading-tight tracking-tight text-[var(--color-ink)]"
+                        className="type-section-heading text-[var(--color-ink)]"
                     >
                         Frequently Asked Questions
                     </h2>
 
-                    <p className="mt-2 text-sm leading-relaxed text-[var(--color-muted)] sm:text-base">
+                    <p className="type-body mt-2 text-[var(--color-muted)]">
                         Everything you need to know before getting started.
                     </p>
                 </header>
@@ -69,7 +69,7 @@ export default function Faq() {
                                     }
                                     className="flex min-h-14 w-full items-center justify-between gap-4 py-4 text-left sm:gap-6 sm:py-5"
                                 >
-                                    <span className="min-w-0 flex-1 text-sm font-medium leading-relaxed text-[var(--color-ink)] sm:text-base">
+                                    <span                                                                         className="type-body min-w-0 flex-1 text-[var(--color-ink)]">
                                         {item.question}
                                     </span>
 
@@ -91,7 +91,7 @@ export default function Faq() {
                                         }`}
                                 >
                                     <div className="min-h-0 overflow-hidden">
-                                        <p className="max-w-xl pb-5 pr-6 text-sm leading-6 text-[var(--color-body)] sm:pr-10 sm:text-base">
+                                        <p className="type-body max-w-xl pb-5 pr-6 text-[var(--color-body)] sm:pr-10">
                                             {item.answer}
                                         </p>
                                     </div>

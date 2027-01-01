@@ -117,7 +117,7 @@ export function ExpandableGallery({
                   <span className="rounded-full bg-[var(--color-surface-soft)] p-2">
                     <ArrowLeft className="h-5 w-5" aria-hidden="true" />
                   </span>
-                  <span className="text-sm font-medium">Go back</span>
+                  <span className="text-sm">Go back</span>
                 </motion.button>
               )}
             </AnimatePresence>
@@ -203,7 +203,7 @@ export function ExpandableGallery({
                         priority={isPrimary}
                       />
                       {isExpanded && photo.name && (
-                        <span className="absolute inset-x-3 bottom-3 rounded-full bg-white/90 px-3 py-2 text-center text-sm font-medium text-[var(--color-ink)] backdrop-blur-sm">
+                        <span className="absolute inset-x-3 bottom-3 rounded-full bg-white/90 px-3 py-2 text-center text-sm text-[var(--color-ink)] backdrop-blur-sm">
                           {photo.name}
                         </span>
                       )}
@@ -221,12 +221,12 @@ export function ExpandableGallery({
                   exit={{ opacity: 0 }}
                   className="max-w-2xl space-y-8 text-center"
                 >
-                  <p className="mb-3 text-[11px] font-semibold uppercase tracking-[0.14em] text-[var(--color-muted)]">
+                  <p className="mb-3 text-[11px] uppercase tracking-[0.14em] text-[var(--color-muted)]">
                     {eyebrow}
                   </p>
                   <h2
                     id="preset-gallery-title"
-                    className="text-3xl font-semibold leading-tight tracking-[-0.04em] text-[var(--color-ink)] md:text-[40px]"
+                    className="type-section-heading text-[var(--color-ink)]"
                   >
                     {title}
                   </h2>

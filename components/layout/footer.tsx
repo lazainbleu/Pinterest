@@ -49,7 +49,7 @@ export default function Footer() {
                                 href={social.href}
                                 target="_blank"
                                 rel="noopener noreferrer"
-                                className="text-[12px] font-normal tracking-[0.01em] text-[var(--color-muted)] transition-colors duration-200 hover:text-[var(--color-ink)] sm:text-[13px]"
+                                className="type-label font-normal tracking-[0.01em] text-[var(--color-muted)] transition-colors duration-200 hover:text-[var(--color-ink)]"
                             >
                                 {social.label}
                             </Link>
@@ -75,7 +75,7 @@ export default function Footer() {
                         >
                             <Link
                                 href={link.href}
-                                className="text-[12px] font-normal tracking-[0.01em] text-[var(--color-muted)] transition-colors duration-200 hover:text-[var(--color-ink)] sm:text-[13px]"
+                                className="type-label font-normal tracking-[0.01em] text-[var(--color-muted)] transition-colors duration-200 hover:text-[var(--color-ink)]"
                             >
                                 {link.label}
                             </Link>
@@ -93,7 +93,7 @@ export default function Footer() {
                 </div>
 
                 {/* Copyright */}
-                <p className="mt-4 text-center text-[11px] font-normal tracking-[0.01em] text-[var(--color-muted)] sm:text-xs">
+                <p className="type-label mt-4 text-center font-normal tracking-[0.01em] text-[var(--color-muted)]">
                     © {year} Lazain Bleu. All rights reserved.
                 </p>
 

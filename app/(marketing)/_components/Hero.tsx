@@ -6,6 +6,7 @@ import WorkWallHero, {
 } from "@/components/ui/work-wall-hero";
 
 import { TestimonialBadge } from "@/components/ui/testimonial-badge";
+import { getPolarCheckoutUrl } from "@/lib/checkout";
 
 const WORKS: WallWork[] = [
   {
@@ -82,9 +83,6 @@ const PROMPTS = [
   "Create a clean, consistent feed…",
 ];
 
-const CHECKOUT_URL =
-  "https://buy.polar.sh/polar_cl_MBRLKkbwJIEsf7xSdO1rIntopLBGykrJLGUV63PIylh";
-
 export default function Hero() {
   return (
     <WorkWallHero
@@ -92,7 +90,7 @@ export default function Hero() {
       title={["One look.", "Every kind of light."]}
       body="Five polished Lightroom presets for feed-ready travel, portraits, interiors, and everyday moments."
       prompts={PROMPTS}
-      ctaHref={CHECKOUT_URL}
+      ctaHref={getPolarCheckoutUrl()}
       works={WORKS}
       background="#f7f6f3"
       ink="#1a1b18"

@@ -6,11 +6,12 @@ import Image from "next/image";
 import Link from "next/link";
 import { AnimatePresence, motion } from "motion/react";
 import { Menu, X, ArrowUpRight } from "lucide-react";
+import { getPolarCheckoutUrl } from "@/lib/checkout";
 
 const navLinks = [
-    { label: "Presets", href: "#products" },
-    { label: "Compare", href: "#compare" },
-    { label: "Pricing", href: "#pricing" },
+    { label: "Presets", href: "/#presets" },
+    { label: "Compare", href: "/#comparison" },
+    { label: "Pricing", href: "/#pricing" },
 ];
 
 export default function Navbar() {
@@ -42,7 +43,7 @@ export default function Navbar() {
                         <Link
                             key={link.label}
                             href={link.href}
-                            className="rounded-full px-3 py-2 text-[12px] font-medium text-[var(--color-muted)] transition-colors duration-200 hover:bg-[var(--color-surface-soft)] hover:text-[var(--color-ink)]"
+                            className="rounded-full px-3 py-2 text-sm text-[var(--color-muted)] transition-colors duration-200 hover:bg-[var(--color-surface-soft)] hover:text-[var(--color-ink)]"
                         >
                             {link.label}
                         </Link>
@@ -50,13 +51,13 @@ export default function Navbar() {
                 </div>
 
                 {/* Desktop CTA */}
-                <Link
-                    href="#presets"
-                    className="hidden shrink-0 items-center gap-1.5 rounded-full bg-[var(--color-button-ink)] px-4 py-2 text-[11px] font-medium !text-white transition-opacity hover:opacity-80 md:flex"
+                <a
+                    href={getPolarCheckoutUrl()}
+                    className="hidden shrink-0 items-center gap-1.5 rounded-full bg-[var(--color-button-ink)] px-4 py-2 text-sm !text-white transition-opacity hover:opacity-80 md:flex"
                 >
-                    <span className="!text-white">Get All Collection</span>
+                    <span className="!text-white">Get Lifetime Access</span>
                     <ArrowUpRight size={13} className="!text-white" />
-                </Link>
+                </a>
 
                 {/* Mobile Toggle */}
                 <button
@@ -109,7 +110,7 @@ export default function Navbar() {
                                         <Link
                                             href={link.href}
                                             onClick={() => setIsOpen(false)}
-                                            className="flex items-center justify-between rounded-xl px-3.5 py-3 text-[13px] font-medium text-[var(--color-body)] transition-colors hover:bg-[var(--color-surface-soft)] hover:text-[var(--color-ink)]"
+                                            className="flex items-center justify-between rounded-xl px-3.5 py-3 text-sm text-[var(--color-body)] transition-colors hover:bg-[var(--color-surface-soft)] hover:text-[var(--color-ink)]"
                                         >
                                             {link.label}
                                             <ArrowUpRight
@@ -123,16 +124,16 @@ export default function Navbar() {
                                 <div className="my-1.5 h-px bg-[var(--color-hairline)]" />
 
                                 {/* Mobile CTA */}
-                                <Link
-                                    href="#presets"
+                                <a
+                                    href={getPolarCheckoutUrl()}
                                     onClick={() => setIsOpen(false)}
-                                    className="flex items-center justify-center gap-1.5 rounded-full bg-[var(--color-button-ink)] px-4 py-3 text-[12px] font-medium !text-white transition-opacity hover:opacity-80"
+                                    className="flex items-center justify-center gap-1.5 rounded-full bg-[var(--color-button-ink)] px-4 py-3 text-sm !text-white transition-opacity hover:opacity-80"
                                 >
                                     <span className="!text-white">
-                                        Explore Collection
+                                        Get Lifetime Access
                                     </span>
                                     <ArrowUpRight size={13} className="!text-white" />
-                                </Link>
+                                </a>
                             </div>
                         </motion.div>
                     )}

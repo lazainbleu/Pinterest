@@ -46,11 +46,11 @@ function CompareCard({ item }: { item: Comparison }) {
     return (
         <article className="group min-w-0">
             <div className="mb-3 flex items-center justify-between">
-                <span className="text-[9px] font-medium tracking-[0.18em] text-neutral-500 sm:text-[10px]">
+                <span className="type-label tracking-[0.18em] text-neutral-500">
                     {item.category}
                 </span>
 
-                <span className="text-[9px] tabular-nums tracking-wider text-neutral-400 sm:text-[10px]">
+                <span className="type-label tabular-nums tracking-wider text-neutral-400">
                     {item.number} / 03
                 </span>
             </div>
@@ -87,11 +87,11 @@ function CompareCard({ item }: { item: Comparison }) {
             </div>
 
             <div className="mt-4 space-y-2 sm:mt-5">
-                <h3 className="font-serif text-[clamp(1.25rem,2vw,1.65rem)] leading-[1.2] tracking-tight text-[#1a1b18]">
+                <h3 className="type-card-heading font-sans text-[#1a1b18]">
                     {item.title}
                 </h3>
 
-                <p className="max-w-sm text-[12px] leading-[1.75] text-neutral-500 sm:text-[13px]">
+                <p className="type-body max-w-sm text-neutral-500">
                     {item.description}
                 </p>
             </div>
@@ -107,17 +107,17 @@ export default function Compare() {
         >
             <div className="mx-auto w-full max-w-[1240px]">
                 <header className="mx-auto mb-9 max-w-[560px] text-center sm:mb-12 lg:mb-14">
-                    <span className="text-[9px] font-medium tracking-[0.2em] text-[#315d50] sm:text-[10px] sm:tracking-[0.22em]">
+                    <span className="type-label tracking-[0.2em] text-[#315d50]">
                         THE DIFFERENCE IS IN THE DETAILS
                     </span>
 
-                    <h2 className="mx-auto mt-4 max-w-[480px] font-serif text-[clamp(1.9rem,4.2vw,3.25rem)] leading-[1.12] tracking-[-0.035em] text-[#1a1b18]">
+                    <h2 className="type-section-heading mx-auto mt-4 max-w-[480px] font-sans text-[#1a1b18]">
                         One click.
                         <br />
                         A whole new feeling.
                     </h2>
 
-                    <p className="mx-auto mt-4 max-w-[390px] text-[12px] leading-[1.8] text-neutral-500 sm:mt-5 sm:text-[13px] lg:text-sm">
+                    <p className="type-body mx-auto mt-4 max-w-[390px] text-neutral-500 sm:mt-5">
                         Explore the transformation. Drag each slider to discover
                         how a consistent color palette changes the way your
                         moments feel.
@@ -130,7 +130,7 @@ export default function Compare() {
                     ))}
                 </div>
 
-                <p className="mt-9 text-center text-[9px] font-medium tracking-[0.14em] text-neutral-400 sm:mt-12 sm:text-[10px] sm:tracking-[0.16em]">
+                <p className="type-label mt-9 text-center tracking-[0.14em] text-neutral-400 sm:mt-12">
                     DRAG THE DIVIDER TO COMPARE BEFORE & AFTER
                 </p>
             </div>

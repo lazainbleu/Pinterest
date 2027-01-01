@@ -100,9 +100,9 @@ export function TestimonialBadge({
                 ))}
             </motion.div>
 
-            <p className="whitespace-nowrap text-[10px] leading-none text-neutral-600 sm:text-xs">
+            <p className="type-label whitespace-nowrap leading-none text-neutral-600">
                 Trusted by{" "}
-                <span className="font-semibold text-neutral-950">
+                <span className="text-neutral-950">
                     {count}
                 </span>{" "}
                 {label}.

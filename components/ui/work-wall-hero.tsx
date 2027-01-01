@@ -34,14 +34,11 @@ export type WorkWallHeroProps = {
 
 const IMG = "https://kedhar-components.pages.dev/work-wall-hero/";
 
-const FONT_HREF =
-  "https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400&family=Inter:wght@400;500&display=swap";
-
 const CSS =
-  ".wwh-root{position:relative;width:100%;overflow:hidden;container-type:size;background:var(--wwh-bg);color:var(--wwh-ink);font-family:Inter,ui-sans-serif,system-ui,sans-serif;isolation:isolate;touch-action:pan-y;user-select:text;-webkit-user-select:text}" +
+  ".wwh-root{position:relative;width:100%;overflow:hidden;container-type:size;background:var(--wwh-bg);color:var(--wwh-ink);font-family:var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;isolation:isolate;touch-action:pan-y;user-select:text;-webkit-user-select:text}" +
   ".wwh-root *{box-sizing:border-box}" +
   ".wwh-root img{max-width:none;display:block}" +
-  ".wwh-h{position:absolute;left:50%;top:calc(11cqh + 24px);transform:translateX(-50%);margin:0;width:92cqw;text-align:center;font-family:Newsreader,Georgia,serif;font-weight:400;font-size:clamp(28px,min(4.6cqw,7cqh),74px);line-height:1.02;letter-spacing:-.025em;z-index:4;user-select:text;-webkit-user-select:text}" +
+  ".wwh-h{position:absolute;left:50%;top:calc(11cqh + 24px);transform:translateX(-50%);margin:0;width:92cqw;text-align:center;font-family:var(--font-geist-sans),ui-sans-serif,system-ui,sans-serif;font-weight:400;font-size:var(--marketing-title-size,clamp(28px,min(4.6cqw,7cqh),74px));line-height:1.02;letter-spacing:-.025em;z-index:4;user-select:text;-webkit-user-select:text}" +
   ".wwh-h span{display:block}" +
   ".wwh-stage{position:absolute;left:0;right:0;top:var(--wwh-wt);height:var(--wwh-wh);perspective:var(--wwh-per);perspective-origin:50% 50%;z-index:2;cursor:grab;user-select:none;-webkit-user-select:none;touch-action:pan-y}" +
   ".wwh-stage:active{cursor:grabbing}" +
@@ -51,11 +48,11 @@ const CSS =
   ".wwh-face img{width:100%;height:100%;object-fit:cover;pointer-events:none}" +
   ".wwh-card:hover .wwh-face{transform:translateZ(60px)}" +
   ".wwh-copy{position:absolute;left:50%;transform:translateX(-50%);top:calc(var(--wwh-wt) + var(--wwh-wh) + 3cqh);width:min(440px,88cqw);text-align:center;z-index:4;display:flex;flex-direction:column;align-items:center;gap:clamp(12px,2cqh,19px);user-select:text;-webkit-user-select:text}" +
-  ".wwh-copy p{margin:0;font-size:clamp(12px,1.75cqh,14.5px);line-height:1.5;color:var(--wwh-muted);user-select:text;-webkit-user-select:text}" +
+  ".wwh-copy p{margin:0;font-size:clamp(14px,1.75cqh,16px);line-height:1.5;color:var(--wwh-muted);user-select:text;-webkit-user-select:text}" +
   ".wwh-prompt{display:flex;align-items:center;gap:12px;width:min(340px,86cqw);height:52px;padding:0 8px 0 16px;border-radius:14px;background:#1b1b1d;color:#f2f2f4;text-decoration:none;box-shadow:0 18px 30px -18px rgba(0,0,0,.6);transition:transform .25s cubic-bezier(.2,.7,.2,1);user-select:text;-webkit-user-select:text}" +
   ".wwh-prompt:hover{transform:translateY(-2px)}" +
   ".wwh-loop{flex:none;width:22px;height:12px;border:2px solid currentColor;border-radius:999px;opacity:.75;position:relative}" +
-  ".wwh-type{flex:1;min-width:0;font-size:12.5px;line-height:1.35;text-align:left;color:#d8d8dc;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;user-select:text;-webkit-user-select:text}" +
+  ".wwh-type{flex:1;min-width:0;font-size:14px;line-height:1.35;text-align:left;color:#d8d8dc;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;user-select:text;-webkit-user-select:text}" +
   ".wwh-caret{display:inline-block;width:1px;height:1em;background:currentColor;margin-left:1px;vertical-align:-2px;animation:wwh-blink 1s steps(1) infinite;user-select:none;-webkit-user-select:none}" +
   ".wwh-send{flex:none;display:grid;place-items:center;width:34px;height:34px;border-radius:10px;background:#3a3a3e}" +
   ".wwh-bottom{display:flex;width:100%;justify-content:center;align-items:center}" +
@@ -345,7 +342,7 @@ export default function WorkWallHero({
     "--wwh-muted":
       "color-mix(in oklab, " + ink + " 70%, " + background + ")",
     "--wwh-wt":
-      "calc(11cqh + 24px + clamp(28px, min(4.6cqw, 7cqh), 74px) * 2.3)",
+      "calc(11cqh + 24px + var(--marketing-title-size, clamp(28px, min(4.6cqw, 7cqh), 74px)) * 2.3)",
     "--wwh-wh": "min(40cqh, 46cqw)",
     "--wwh-per": "max(520px, 62cqw)",
     "--wwh-r": "10px",
@@ -359,7 +356,6 @@ export default function WorkWallHero({
       style={vars}
       aria-label={title.join(" ")}
     >
-      <link rel="stylesheet" href={FONT_HREF} />
       <style>{CSS}</style>
 
       <h1 className="wwh-h">
